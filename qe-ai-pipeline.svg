@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1110" viewBox="0 0 1600 1110" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1110" fill="#f8fafc"/>
+
+  <!-- Title -->
+  <text x="800" y="60" font-size="38" fill="#0f172a" font-weight="700" text-anchor="middle">AI-Assisted QE Pipeline: From Epic to Xray</text>
+  <text x="800" y="98" font-size="20" fill="#475569" text-anchor="middle">Give the agent a Slack channel. It drafts a test plan and test cases, a tester approves them, and a Slack bot publishes them to Xray.</text>
+
+  <!-- ================= STAGE 1: GENERATE ================= -->
+  <text x="40" y="145" font-size="16" fill="#4f46e5" font-weight="700" letter-spacing="1">① GENERATE · Glean agent with Slack, Jira and GitHub connectors</text>
+
+  <!-- Sources -->
+  <rect x="40" y="170" width="300" height="305" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="58" y="203" font-size="20" fill="#0f172a" font-weight="700">Source context</text>
+  <text x="58" y="224" font-size="13" fill="#64748b">read-only</text>
+  <rect x="58" y="235" width="264" height="65" rx="10" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="74" y="261" font-size="16" fill="#0f172a" font-weight="700">Slack channel</text>
+  <text x="74" y="283" font-size="13" fill="#334155">Entry point: threads, screenshots</text>
+  <rect x="58" y="315" width="264" height="65" rx="10" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="74" y="341" font-size="16" fill="#0f172a" font-weight="700">Jira</text>
+  <text x="74" y="363" font-size="13" fill="#334155">Epic, child tickets, criteria</text>
+  <rect x="58" y="395" width="264" height="65" rx="10" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="74" y="421" font-size="16" fill="#0f172a" font-weight="700">GitHub</text>
+  <text x="74" y="443" font-size="13" fill="#334155">PRs scoped by component → repo</text>
+
+  <line x1="340" y1="322" x2="388" y2="322" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Glean agent -->
+  <rect x="390" y="170" width="560" height="305" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="2.5"/>
+  <text x="410" y="203" font-size="20" fill="#0f172a" font-weight="700">Glean QE Agent</text>
+  <text x="410" y="226" font-size="14" fill="#64748b">Risk-focused test plan and test case generator</text>
+
+  <rect x="410" y="245" width="255" height="100" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+  <circle cx="432" cy="269" r="14" fill="#4f46e5"/>
+  <text x="432" y="274" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+  <text x="454" y="274" font-size="16" fill="#0f172a" font-weight="700">Reconcile sources</text>
+  <text x="422" y="303" font-size="14" fill="#334155">Newest Slack / Jira decision</text>
+  <text x="422" y="325" font-size="14" fill="#334155">wins; PRs kept per platform</text>
+
+  <rect x="675" y="245" width="255" height="100" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+  <circle cx="697" cy="269" r="14" fill="#4f46e5"/>
+  <text x="697" y="274" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+  <text x="719" y="274" font-size="16" fill="#0f172a" font-weight="700">Resolve scope</text>
+  <text x="687" y="303" font-size="14" fill="#334155">Platform, version/build,</text>
+  <text x="687" y="325" font-size="14" fill="#334155">flags, permissions, rollout</text>
+
+  <rect x="410" y="358" width="255" height="100" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+  <circle cx="432" cy="382" r="14" fill="#4f46e5"/>
+  <text x="432" y="387" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+  <text x="454" y="387" font-size="16" fill="#0f172a" font-weight="700">Audit coverage</text>
+  <text x="422" y="416" font-size="14" fill="#334155">Every requirement mapped</text>
+  <text x="422" y="438" font-size="14" fill="#334155">to a test case, no gaps</text>
+
+  <rect x="675" y="358" width="255" height="100" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+  <circle cx="697" cy="382" r="14" fill="#4f46e5"/>
+  <text x="697" y="387" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+  <text x="719" y="387" font-size="16" fill="#0f172a" font-weight="700">Propose for review</text>
+  <text x="687" y="416" font-size="14" fill="#334155">Flows, P0/P1/P2 priorities,</text>
+  <text x="687" y="438" font-size="14" fill="#334155">open questions</text>
+
+  <line x1="950" y1="322" x2="998" y2="322" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Approval gate -->
+  <rect x="1000" y="170" width="250" height="305" rx="14" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="1018" y="203" font-size="20" fill="#0f172a" font-weight="700">Approval gate</text>
+  <text x="1018" y="224" font-size="13" fill="#16a34a" font-weight="700">HUMAN STEP</text>
+  <text x="1018" y="258" font-size="16" fill="#334155">QA tester reviews the</text>
+  <text x="1018" y="282" font-size="16" fill="#334155">proposed flows, priorities</text>
+  <text x="1018" y="306" font-size="16" fill="#334155">and open questions.</text>
+  <text x="1018" y="346" font-size="16" fill="#334155"><tspan font-weight="700">Approve</tspan> → build the sheet</text>
+  <text x="1018" y="372" font-size="16" fill="#334155"><tspan font-weight="700">Correct</tspan> → agent revises</text>
+  <line x1="1018" y1="420" x2="1232" y2="420" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="1018" y="446" font-size="13" fill="#64748b">No sheet before explicit approval</text>
+
+  <!-- Revision loop -->
+  <path d="M1125,170 L1125,154 L900,154 L900,168" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowGreen)"/>
+  <text x="1012" y="145" font-size="13" fill="#16a34a" text-anchor="middle">corrections or more info → revise and re-propose</text>
+
+  <line x1="1250" y1="322" x2="1298" y2="322" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="1274" y="310" font-size="12" fill="#16a34a" text-anchor="middle">approved</text>
+
+  <!-- Workbook -->
+  <rect x="1300" y="170" width="270" height="305" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+  <text x="1318" y="203" font-size="20" fill="#0f172a" font-weight="700">Validated workbook</text>
+  <text x="1318" y="224" font-size="13" fill="#64748b">.xlsx spreadsheet</text>
+  <rect x="1318" y="235" width="234" height="65" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="1334" y="261" font-size="16" fill="#0f172a" font-weight="700">Test Plan</text>
+  <text x="1334" y="283" font-size="13" fill="#334155">Summary, risks, flags, setup</text>
+  <rect x="1318" y="315" width="234" height="65" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="1334" y="341" font-size="16" fill="#0f172a" font-weight="700">Test Cases</text>
+  <text x="1334" y="363" font-size="13" fill="#334155">15 fixed columns, P0–P2</text>
+  <text x="1318" y="410" font-size="13" fill="#64748b">Checked before hand-off:</text>
+  <text x="1318" y="430" font-size="13" fill="#64748b">headers, priorities, step and</text>
+  <text x="1318" y="450" font-size="13" fill="#64748b">result numbering, no duplicates</text>
+
+  <!-- Hand-off down to stage 2 -->
+  <line x1="1440" y1="475" x2="1440" y2="608" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="1452" y="545" font-size="13" fill="#64748b">hand-off to QA</text>
+
+  <!-- ================= STAGE 2: PUBLISH ================= -->
+  <text x="40" y="585" font-size="16" fill="#ea580c" font-weight="700" letter-spacing="1">② PUBLISH · Slack bot on AWS serverless</text>
+
+  <!-- QA review & upload -->
+  <rect x="1310" y="610" width="260" height="200" rx="14" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="1328" y="645" font-size="19" fill="#0f172a" font-weight="700">QA review + upload</text>
+  <text x="1328" y="666" font-size="13" fill="#16a34a" font-weight="700">HUMAN STEP</text>
+  <text x="1328" y="696" font-size="15" fill="#334155">Tester edits cases or plan,</text>
+  <text x="1328" y="719" font-size="15" fill="#334155">uploads the .xlsx to Slack</text>
+  <text x="1328" y="742" font-size="15" fill="#334155">and tags the bot with the</text>
+  <text x="1328" y="765" font-size="15" fill="#334155">feature name</text>
+
+  <line x1="1310" y1="710" x2="1262" y2="710" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Slack -->
+  <rect x="1010" y="610" width="250" height="200" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="1028" y="645" font-size="19" fill="#0f172a" font-weight="700">Slack app</text>
+  <text x="1028" y="680" font-size="15" fill="#334155">Listens for @mentions</text>
+  <text x="1028" y="703" font-size="15" fill="#334155">and forwards the event</text>
+  <text x="1028" y="726" font-size="15" fill="#334155">over HTTPS</text>
+  <line x1="1028" y1="758" x2="1242" y2="758" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="1028" y="784" font-size="13" fill="#64748b">Slack Events API</text>
+
+  <line x1="1010" y1="710" x2="962" y2="710" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- API Gateway -->
+  <rect x="710" y="610" width="250" height="200" rx="14" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="728" y="645" font-size="19" fill="#0f172a" font-weight="700">API Gateway</text>
+  <text x="728" y="680" font-size="15" fill="#334155">Public HTTPS endpoint</text>
+  <text x="728" y="703" font-size="15" fill="#334155">that receives Slack</text>
+  <text x="728" y="726" font-size="15" fill="#334155">events</text>
+  <line x1="728" y1="758" x2="942" y2="758" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="728" y="784" font-size="13" fill="#64748b">AWS</text>
+
+  <line x1="710" y1="710" x2="662" y2="710" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Lambda -->
+  <rect x="380" y="610" width="280" height="200" rx="14" fill="#ffffff" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="398" y="645" font-size="19" fill="#0f172a" font-weight="700">Lambda: Xray bot</text>
+  <text x="398" y="680" font-size="15" fill="#334155">Downloads the workbook,</text>
+  <text x="398" y="703" font-size="15" fill="#334155">parses both sheets and</text>
+  <text x="398" y="726" font-size="15" fill="#334155">creates them in Xray</text>
+  <line x1="398" y1="758" x2="642" y2="758" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="398" y="784" font-size="13" fill="#64748b">AWS</text>
+
+  <line x1="380" y1="710" x2="332" y2="710" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Xray -->
+  <rect x="40" y="610" width="290" height="200" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="2.5"/>
+  <text x="58" y="645" font-size="19" fill="#0f172a" font-weight="700">Xray</text>
+  <text x="58" y="680" font-size="15" fill="#334155">Test Plan for the feature,</text>
+  <text x="58" y="703" font-size="15" fill="#334155">with its test cases linked</text>
+  <text x="58" y="726" font-size="15" fill="#334155">and ready to execute</text>
+  <line x1="58" y1="758" x2="312" y2="758" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="58" y="784" font-size="13" fill="#64748b">Test management in Jira</text>
+
+  <!-- ================= STAGE 3: MONITOR + AUTOMATE ================= -->
+  <line x1="185" y1="810" x2="185" y2="878" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="520" y1="810" x2="520" y2="878" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="532" y="850" font-size="13" fill="#64748b">logs</text>
+
+  <!-- Automation agents -->
+  <rect x="40" y="880" width="290" height="170" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="2.5"/>
+  <text x="58" y="915" font-size="19" fill="#0f172a" font-weight="700">AI test agents</text>
+  <text x="58" y="950" font-size="15" fill="#334155">Mobile (iOS, Android) and</text>
+  <text x="58" y="973" font-size="15" fill="#334155">web agents turn test cases</text>
+  <text x="58" y="996" font-size="15" fill="#334155">into automated test runs</text>
+
+  <!-- CloudWatch -->
+  <rect x="380" y="880" width="280" height="170" rx="14" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="398" y="915" font-size="19" fill="#0f172a" font-weight="700">CloudWatch</text>
+  <text x="398" y="950" font-size="15" fill="#334155">Lambda logs for</text>
+  <text x="398" y="973" font-size="15" fill="#334155">monitoring and debugging</text>
+
+  <!-- Design choices -->
+  <rect x="710" y="880" width="860" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="735" y="915" font-size="19" fill="#0f172a" font-weight="700">Design choices</text>
+  <text x="735" y="952" font-size="15" fill="#334155">• Human approval before any spreadsheet is built</text>
+  <text x="735" y="984" font-size="15" fill="#334155">• Read-only on Jira; newest decision wins</text>
+  <text x="735" y="1016" font-size="15" fill="#334155">• Every requirement maps to a test case</text>
+  <text x="1150" y="952" font-size="15" fill="#334155">• PR context kept to each platform's repo</text>
+  <text x="1150" y="984" font-size="15" fill="#334155">• Serverless bot: nothing to host or patch</text>
+  <text x="1150" y="1016" font-size="15" fill="#334155">• Analytics checks kept out of scope</text>
+
+  <!-- Legend -->
+  <rect x="40" y="1074" width="16" height="16" rx="3" fill="#ffffff" stroke="#4f46e5" stroke-width="2.5"/>
+  <text x="64" y="1087" font-size="14" fill="#475569">AI agent</text>
+  <rect x="160" y="1074" width="16" height="16" rx="3" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="184" y="1087" font-size="14" fill="#475569">Human step</text>
+  <rect x="300" y="1074" width="16" height="16" rx="3" fill="#ffffff" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="324" y="1087" font-size="14" fill="#475569">AWS</text>
+  <rect x="390" y="1074" width="16" height="16" rx="3" fill="#ffffff" stroke="#0ea5e9" stroke-width="2.5"/>
+  <text x="414" y="1087" font-size="14" fill="#475569">Connected tool</text>
+  <rect x="550" y="1074" width="16" height="16" rx="3" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
+  <text x="574" y="1087" font-size="14" fill="#475569">Artifact</text>
+</svg>
